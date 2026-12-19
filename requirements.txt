@@ -1,0 +1,7 @@
+# Dependencias do projeto
+
+# Usada apenas pela demonstracao de keylogger (keylogger_sim/keylogger_edu.py)
+# para capturar eventos de teclado de forma multiplataforma.
+pynput>=1.7
+
+# As demonstracoes de ransomware usam apenas a biblioteca padrao do Python.

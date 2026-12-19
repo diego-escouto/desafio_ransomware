@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Sandbox gerada em runtime
+ransomware_sim/sandbox/
+*.locked
+
+# Sistema / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
